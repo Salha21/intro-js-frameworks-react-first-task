@@ -1,0 +1,93 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.pc{
+    width: 350px;
+    margin: 20px;
+    border-radius: 100px;
+    padding-bottom: 20px;
+    background: white;
+}
+
+.gradient{
+    background-image: linear-gradient(rgba(0, 128, 0, 0.219), green);
+    height: 125px;
+    border-radius: 4px 4px 0px 0px ;   
+}
+
+.profile-down img{
+    height: 150px;
+    border-radius: 100;
+    margin-top: -75px;
+    padding: 5px;
+    background: white;
+    border-radius: 100px;
+}
+
+.profile-tittle{
+    font-size: 16px;
+    font-weight: 600px;
+    border-radius: 100px;
+
+}
+
+.profile-description{
+    padding: 20px 40px;
+    font-size: 12px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: justify;
+    padding-top: 10px;
+    
+}
+
+.profile-button{
+    font-size: 16px;
+    background: green;
+    margin: 10px 100px;
+    padding-top: 8px;
+    padding-bottom: 10px;
+    border-radius: 40px;
+}
+
+
+
